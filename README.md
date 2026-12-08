@@ -9,7 +9,7 @@ Versi ini **tidak memerlukan root**. Sebagai gantinya menggunakan [Shizuku](http
 | Akses `/dev/uinput` | ✅ via `su` | ✅ via Shizuku UserService |
 | Akses `/dev/input/event*` | ✅ via `su` | ✅ via Shizuku (shell group=input) |
 | Terdeteksi root | ❌ Ya (SafetyNet/Play Integrity) | ✅ Tidak |
-| Perlu ADB satu kali | ✅ Tidak | ⚠ Ya (untuk start Shizuku via ADB) |
+| Perlu ADB satu kali | ✅ Tidak | ⚠ Ya (untuk start Shizuku via ADB) ||
 | App banking tetap jalan | ❌ Tidak selalu | ✅ Ya |
 
 ## Cara pakai
